@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Data Pasien</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Dashboard Klinik</h1>
+      <p>Manajemen data pasien berbasis DOM</p>
+    </div>
+    <span class="badge">Rawat Jalan</span>
+  </header>
+
+  <main class="container">
+    <!-- Ringkasan Dashboard -->
+    <section class="stats-grid" aria-label="Ringkasan Pasien">
+      <article class="stat-card">
+        <span>Total Pasien</span>
+        <strong id="totalPatients">0</strong>
+      </article>
+      <article class="stat-card">
+        <span>Menunggu</span>
+        <strong id="waitingPatients">0</strong>
+      </article>
+      <article class="stat-card">
+        <span>Selesai Diperiksa</span>
+        <strong id="donePatients">0</strong>
+      </article>
+    </section>
+
+    <section class="workspace">
+      <!-- Wadah formulir yang dibuat lewat JavaScript DOM -->
+      <article class="card">
+        <h2>Input Data Pasien</h2>
+        <div id="formContainer"></div>
+      </article>
+
+      <!-- Daftar Pasien -->
+      <article class="card">
+        <div class="list-header">
+          <h2>Daftar Pasien</h2>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Cari nama atau keluhan..."
+          />
+        </div>
+        <div id="patientList" class="patient-list"></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
